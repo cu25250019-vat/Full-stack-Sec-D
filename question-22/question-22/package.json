@@ -1,0 +1,13 @@
+{
+  "name": "q22-stored-xss",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "vulnerable": "node vulnerable.js",
+    "secure": "node secure.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "helmet": "^8.0.0"
+  }
+}

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comment Section</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>Comment Section</h1>
+    <p class="badge {{mode}}">{{label}}</p>
+    <form method="POST" action="/comment">
+      <textarea name="comment" rows="3" maxlength="500" placeholder="Write a comment..." required></textarea>
+      <button type="submit">Post Comment</button>
+    </form>
+    <ul>{{comments}}</ul>
+  </main>
+</body>
+</html>

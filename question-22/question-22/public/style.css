@@ -1,0 +1,12 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 32px 16px; font-family: system-ui, sans-serif; background: #f1f5f9; color: #0f172a; }
+main { max-width: 600px; margin: auto; padding: 24px; background: #fff; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+h1 { margin-top: 0; }
+.badge { display: inline-block; padding: 4px 12px; border-radius: 99px; font-weight: 600; }
+.vulnerable { background: #fee2e2; color: #991b1b; }
+.secure { background: #dcfce7; color: #166534; }
+textarea { width: 100%; padding: 10px; font: inherit; border: 1px solid #cbd5e1; border-radius: 8px; }
+button { margin-top: 8px; padding: 10px 20px; border: 0; border-radius: 8px; background: #2563eb; color: #fff; font: inherit; cursor: pointer; }
+button:hover { background: #1d4ed8; }
+ul { list-style: none; padding: 0; }
+li { margin-top: 10px; padding: 12px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; overflow-wrap: anywhere; }
